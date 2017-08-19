@@ -1,0 +1,3 @@
+https://github.com/tlandegger/landegger_theodore-webdev/pull/6
+
+In this pull request, I created my proof of concept. I was able to link to the challonge api using node, create the required data for the website, and then display it. The challonge API was a little difficult to work with because player names were in a separate api call from match results. I ended up having to do 2 API calls and combine the data between two different JSON objects, along with taking out the useless data. You can view created tournaments on the tournament list page.
